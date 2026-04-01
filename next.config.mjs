@@ -6,6 +6,16 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-}
+  allowedDevOrigins: ["*.replit.dev", "*.spock.replit.dev"],
+  async redirects() {
+    return [
+      {
+        source: "/",
+        destination: "/dashboard",
+        permanent: false,
+      },
+    ];
+  },
+};
 
-export default nextConfig
+export default nextConfig;
